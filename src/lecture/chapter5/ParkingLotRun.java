@@ -7,7 +7,7 @@ public class ParkingLotRun {
     System.out.println("Aktuelle Anzahl an Autos: " + Car.getCarCount());
 
     Car myCar = new Car(Car.COLOR_GREEN, 580, Car.Brands.LAMBORGHINI, "HAHA");
-    Car yourCar = new Car(Car.COLOR_RED, 120, Car.Brands.MITSUBIHI, "HOHO");
+    Car yourCar = new Car(Car.COLOR_RED, 120, Car.Brands.MITSUBISHI, "HOHO");
 
     System.out.println("Aktuelle Anzahl an Autos: " + Car.getCarCount());
 
@@ -43,13 +43,13 @@ public class ParkingLotRun {
     System.out.println("Mein Auto fährt: " + myCar.getCurrentSpeed() + " km/h");
 
     System.out.println("Mein Auto - Farbe: " + myCar.getColor());
-    System.out.println("Mein Auto - Marke: " + myCar.getBrand() + " Preisklasse: " + myCar.BRAND.getPriceClass());
+    System.out.println("Mein Auto - Marke: " + myCar.getBrand());
     System.out.println("Mein Auto - Nummernschild: " + myCar.getLicensePlate());
     System.out.println("Mein Auto - Leistung: " + myCar.getHp());
 
     yourCar.accelerate(55);
     System.out.println("Dein Auto - Farbe: " + yourCar.getColor());
-    System.out.println("Dein Auto - Marke: " + yourCar.getBrand() + " Preisklasse: " + yourCar.BRAND.getPriceClass());
+    System.out.println("Dein Auto - Marke: " + yourCar.getBrand());
     System.out.println("Dein Auto - Nummernschild: " + yourCar.getLicensePlate());
     System.out.println("Dein Auto - Leistung: " + yourCar.getHp());
     System.out.println("Dein Auto - Aktuelle Geschwindigkeit: " + yourCar.getCurrentSpeed() + " km/h");

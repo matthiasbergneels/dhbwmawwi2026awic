@@ -1,6 +1,6 @@
 package lecture.chapter5;
 
-public class Car {
+public class Car{
 
   public static final String COLOR_RED = "rot";
   public static final String COLOR_GREEN = "grün";
@@ -10,7 +10,7 @@ public class Car {
   public enum Brands {
       MERCEDES("$$$"),
       LAMBORGHINI("$$$$"),
-      MITSUBIHI("$$"),
+      MITSUBISHI("$$"),
       FIAT("$");
 
     private String priceClass;
@@ -21,6 +21,16 @@ public class Car {
 
     public String getPriceClass() {
       return priceClass;
+    }
+
+    @Override
+    public String toString() {
+      return switch(this){
+        case MERCEDES -> "Mercedes" ;
+        case MITSUBISHI -> "Mitsubishi";
+        case LAMBORGHINI -> "Lamborghini";
+        case FIAT -> "Fiat";
+      } + "(" +  priceClass + ")";
     }
   };
 
