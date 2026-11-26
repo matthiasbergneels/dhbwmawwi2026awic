@@ -14,6 +14,7 @@ public class Car {
       FIAT("$");
 
     private String priceClass;
+
     private Brands(String priceClass) {
       this.priceClass = priceClass;
     }
