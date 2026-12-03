@@ -13,6 +13,11 @@ public final class Bird extends Animal {
     System.out.println("Der Vogel " + getName() + " zwitschert! *fiepfiep*");
   }
 
+  @Override
+  public void breathe(){
+    System.out.println("Der Vogel " + getName() + " atmet!");
+  }
+
   public boolean canFly() {
     return canFly;
   }

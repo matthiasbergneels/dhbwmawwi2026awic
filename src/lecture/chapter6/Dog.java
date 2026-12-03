@@ -21,6 +21,11 @@ public class Dog extends Animal{
     System.out.println("und zwar " + amount + "g");
   }
 
+  @Override
+  public void breathe(){
+    System.out.println("Der Hund " + getName() + " atmet!");
+  }
+
   public void bark(){
     System.out.println("Der Hund " + getName() + " bellt! *wuff*");
   }
