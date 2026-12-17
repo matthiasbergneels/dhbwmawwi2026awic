@@ -1,6 +1,8 @@
 package lecture.chapter7;
 
-public class Airplane implements Bookable {
+import java.io.Serializable;
+
+public class Airplane implements Bookable, Serializable, Comparable {
 
   private boolean[] occupiedSeats;
 
@@ -43,5 +45,10 @@ public class Airplane implements Bookable {
       }
     }
     return freeSlots;
+  }
+
+  @Override
+  public int compareTo(Object o) {
+    return 0;
   }
 }

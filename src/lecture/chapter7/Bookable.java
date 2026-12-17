@@ -6,5 +6,16 @@ public interface Bookable {
 
   boolean book(int slots);
   int freeSlots();
+  default boolean reserve(int slots){
+    return false;
+  }
+
+  default String freeSlotsStatusMessage(int slots){
+    if(this.freeSlots() > slots){
+      return "Genug freie Plätze";
+    } else {
+      return "Nicht genug freie Plätze";
+    }
+  }
 
 }

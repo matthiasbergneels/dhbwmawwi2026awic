@@ -1,5 +1,7 @@
 package lecture.chapter6;
 
+import java.io.Serializable;
+
 public class Dog extends Animal{
 
   private String breed;
